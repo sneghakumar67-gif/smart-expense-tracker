@@ -14,6 +14,4 @@ Features
 - Object-Oriented Programming
 - JSON file handling
 
- How to Run
-bash
-python main.py
+
